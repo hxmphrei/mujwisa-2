@@ -1,0 +1,62 @@
+body{
+    background-image:url(webbackground.jpg);
+    color: antiquewhite;
+    margin: 5px;
+    }
+    h1{
+        align-content: center;
+        text-align: center;
+        color: rgb(248, 252, 3);
+        font-size: 40px;
+    }
+table{
+    border-collapse: collapse;
+    }
+  .nav a{
+        text-decoration: none;
+        justify-content: center;
+    }
+    .nav{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        padding: 5px;
+        border-radius: 50px;   
+    }
+    .nav h3{
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%;
+        margin: 0;
+        color: antiquewhite;
+    }
+    .nav a:link{
+        color: rgb(255, 215, 0);
+    }
+     
+    .nav a:visited{
+        color: rgb(255, 165, 0);
+     }
+    .nav:hover{
+        color: rgb(255, 255, 255);
+         background-color: rgba(0, 0, 0, 0.3);
+    }
+    a:active{
+        color: gray;
+    }
+ .topgear{
+background: rgba(255, 255, 255, 0.1);
+color: chocolate;
+backdrop-filter: blur(10px);
+margin:5px;
+height : 150px;
+width: 50%;
+border-radius: 10px;
+align-content: center;
+padding: 7px;
+font-size: 110%;
+ }
+
+
+    
+    
